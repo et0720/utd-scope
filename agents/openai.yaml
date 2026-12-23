@@ -1,0 +1,6 @@
+interface:
+  display_name: "优利德示波器"
+  short_description: "通过 USB 读取优利德示波器电压、单次触发采集和分析波形"
+  default_prompt: "使用 $utd-scope 检查示波器并读取当前电压和波形。"
+policy:
+  allow_implicit_invocation: true
